@@ -1,0 +1,8 @@
+pandas
+openpyxl
+requests
+python-dotenv
+PyQt6
+markdown
+tabulate
+google-genai

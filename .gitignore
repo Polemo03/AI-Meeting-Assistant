@@ -1,0 +1,10 @@
+--- Environment & Secrets ---
+.env
+--- Python ---
+pycache/*.py[cod]*$py.class*.so.Pythonbuild/develop-eggs/dist/downloads/eggs/.eggs/lib/lib64/parts/sdist/var/wheels/*.egg-info/.installed.cfg*.egg
+--- Virtual Environments ---
+venv/.venv/env/ENV/bin/include/share/
+--- Databases & Assets --- Only exclude the active database file
+Meetings.xlsx*.log
+--- IDEs & OS ---
+.vscode/.idea/.DS_StoreThumbs.db
